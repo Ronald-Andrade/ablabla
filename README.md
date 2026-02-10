@@ -5,4 +5,3 @@ Objetivos:
 -Montar meu estúdio pessoal;
 -Dar um golpe em Marcela;
 -Esquecer do meu passado no Brasil;
-
